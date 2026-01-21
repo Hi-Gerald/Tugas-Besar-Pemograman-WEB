@@ -1,0 +1,4 @@
+[
+  { "user_id": 1, "name": "Admin User", "role": "admin", "email": "admin@pertamina.ac.id", "password": "12345678" },
+  { "user_id": 2, "name": "Regular User", "role": "user", "email": "user@pertamina.ac.id", "password": "12345678" }
+]

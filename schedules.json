@@ -1,0 +1,954 @@
+[
+  {
+    "course_name": "Basis Data",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2501"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2501"
+  },
+  {
+    "course_name": "Prak. Pemrograman Web",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2501"
+  },
+  {
+    "course_name": "Basis Data",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2502"
+  },
+  {
+    "course_name": "Pemrograman Berorientasi Objek",
+    "date": "2026-01-19",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2502"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-20",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2503"
+  },
+  {
+    "course_name": "Bahasa Inggris II",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2503"
+  },
+  {
+    "course_name": "Kalkulus I",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2504"
+  },
+  {
+    "course_name": "Sistem Operasi",
+    "date": "2026-01-21",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2504"
+  },
+  {
+    "course_name": "Matematika Diskrit",
+    "date": "2026-01-21",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2504"
+  },
+  {
+    "course_name": "Prak. Pemrograman Web",
+    "date": "2026-01-22",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2505"
+  },
+  {
+    "course_name": "Pembangunan Berkelanjutan",
+    "date": "2026-01-22",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2505"
+  },
+  {
+    "course_name": "Prak. Pemrograman Web",
+    "date": "2026-01-23",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2506"
+  },
+  {
+    "course_name": "Metode Numerik",
+    "date": "2026-01-23",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2506"
+  },
+  {
+    "course_name": "Pemrograman Web",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2507"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-24",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2507"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2507"
+  },
+  {
+    "course_name": "Inovasi dan Kewirausahaan",
+    "date": "2026-01-18",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2508"
+  },
+  {
+    "course_name": "Prak. Pembelajaran Mesin",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2508"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2601"
+  },
+  {
+    "course_name": "Studi Literatur Penulisan Ilmiah",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2601"
+  },
+  {
+    "course_name": "Organisasi dan Arsitektur Komputer",
+    "date": "2026-01-20",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2602"
+  },
+  {
+    "course_name": "Jaringan Komputer",
+    "date": "2026-01-20",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2602"
+  },
+  {
+    "course_name": "Metode Numerik",
+    "date": "2026-01-20",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2602"
+  },
+  {
+    "course_name": "Sistem Operasi",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2603"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-21",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2603"
+  },
+  {
+    "course_name": "Rekayasa Perangkat Lunak",
+    "date": "2026-01-22",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2604"
+  },
+  {
+    "course_name": "Prak. Pembelajaran Mesin",
+    "date": "2026-01-22",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2604"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-23",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2605"
+  },
+  {
+    "course_name": "Kalkulus I",
+    "date": "2026-01-23",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2605"
+  },
+  {
+    "course_name": "Pemrograman Perangkat Bergerak",
+    "date": "2026-01-23",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2605"
+  },
+  {
+    "course_name": "Matematika Diskrit",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2606"
+  },
+  {
+    "course_name": "Organisasi dan Arsitektur Komputer",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2606"
+  },
+  {
+    "course_name": "Kriptografi dan Keamanan Siber",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2607"
+  },
+  {
+    "course_name": "Interaksi Manusia dan Komputer",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2607"
+  },
+  {
+    "course_name": "Cipta Karsa",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2608"
+  },
+  {
+    "course_name": "Kalkulus I",
+    "date": "2026-01-19",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2608"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2608"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-20",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2701"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2701"
+  },
+  {
+    "course_name": "Berpikir Kritis",
+    "date": "2026-01-21",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2702"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2702"
+  },
+  {
+    "course_name": "Prak. Pembelajaran Mesin",
+    "date": "2026-01-22",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2703"
+  },
+  {
+    "course_name": "Kecerdasan Artifisial",
+    "date": "2026-01-22",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2703"
+  },
+  {
+    "course_name": "Inovasi dan Kewirausahaan",
+    "date": "2026-01-22",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2703"
+  },
+  {
+    "course_name": "Prak. Jaringan Komputer",
+    "date": "2026-01-23",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2704"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-23",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2704"
+  },
+  {
+    "course_name": "Inovasi dan Kewirausahaan",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2705"
+  },
+  {
+    "course_name": "Pembelajaran Mesin",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2705"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2706"
+  },
+  {
+    "course_name": "Sistem Informasi",
+    "date": "2026-01-18",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2706"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2706"
+  },
+  {
+    "course_name": "Organisasi dan Arsitektur Komputer",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2707"
+  },
+  {
+    "course_name": "Prak. Algoritma dan Struktur Data",
+    "date": "2026-01-19",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2707"
+  },
+  {
+    "course_name": "Berpikir Kritis",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2708"
+  },
+  {
+    "course_name": "Kalkulus II",
+    "date": "2026-01-20",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2708"
+  },
+  {
+    "course_name": "Rekayasa Perangkat Lunak",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2801"
+  },
+  {
+    "course_name": "Pembelajaran Mesin",
+    "date": "2026-01-21",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2801"
+  },
+  {
+    "course_name": "Aljabar Linear dan Aplikasinya",
+    "date": "2026-01-21",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2801"
+  },
+  {
+    "course_name": "Pengantar Teknologi dan Bisnis Energi",
+    "date": "2026-01-22",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2802"
+  },
+  {
+    "course_name": "Kalkulus II",
+    "date": "2026-01-22",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2802"
+  },
+  {
+    "course_name": "Inovasi dan Kewirausahaan",
+    "date": "2026-01-23",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2803"
+  },
+  {
+    "course_name": "Sistem Informasi",
+    "date": "2026-01-23",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2803"
+  },
+  {
+    "course_name": "Algoritma dan Struktur Data",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2804"
+  },
+  {
+    "course_name": "Analisis dan Perancangan Perangkat Lunak",
+    "date": "2026-01-24",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2804"
+  },
+  {
+    "course_name": "Prak. Dasar Pemrograman",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2804"
+  },
+  {
+    "course_name": "Cipta Karsa",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2805"
+  },
+  {
+    "course_name": "Prak. Pembelajaran Mesin",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2805"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-19",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2806"
+  },
+  {
+    "course_name": "Pemrograman Berorientasi Objek",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2806"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-20",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "2807"
+  },
+  {
+    "course_name": "Interaksi Manusia dan Komputer",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2807"
+  },
+  {
+    "course_name": "Pemrograman Perangkat Bergerak",
+    "date": "2026-01-20",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "2807"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-21",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "2808"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-21",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "2808"
+  },
+  {
+    "course_name": "Cipta Karsa",
+    "date": "2026-01-22",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7201"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-22",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7201"
+  },
+  {
+    "course_name": "Analisis dan Perancangan Perangkat Lunak",
+    "date": "2026-01-23",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "7202"
+  },
+  {
+    "course_name": "Sistem Informasi",
+    "date": "2026-01-23",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7202"
+  },
+  {
+    "course_name": "Sistem Operasi",
+    "date": "2026-01-23",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7202"
+  },
+  {
+    "course_name": "Prak. Pembelajaran Mesin",
+    "date": "2026-01-24",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7203"
+  },
+  {
+    "course_name": "Prak. Pemrograman Berorientasi Objek",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7203"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7204"
+  },
+  {
+    "course_name": "Pemrograman Perangkat Bergerak",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7204"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-19",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7205"
+  },
+  {
+    "course_name": "Kriptografi dan Keamanan Siber",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7205"
+  },
+  {
+    "course_name": "Kecerdasan Artifisial",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7205"
+  },
+  {
+    "course_name": "Pemrograman Web",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7206"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-20",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "7206"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-21",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7207"
+  },
+  {
+    "course_name": "Sistem Operasi",
+    "date": "2026-01-21",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7207"
+  },
+  {
+    "course_name": "Pemodelan Bidang Energi",
+    "date": "2026-01-22",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "7208"
+  },
+  {
+    "course_name": "Metode Numerik",
+    "date": "2026-01-22",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7208"
+  },
+  {
+    "course_name": "Prak. Dasar Pemrograman",
+    "date": "2026-01-22",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7208"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-23",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7209"
+  },
+  {
+    "course_name": "Pemrograman Berorientasi Objek",
+    "date": "2026-01-23",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7209"
+  },
+  {
+    "course_name": "Metode Kreatif Penyelesaian Masalah",
+    "date": "2026-01-24",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7210"
+  },
+  {
+    "course_name": "Jaringan Komputer",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7210"
+  },
+  {
+    "course_name": "Interaksi Manusia dan Komputer",
+    "date": "2026-01-18",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7211"
+  },
+  {
+    "course_name": "Matematika Diskrit",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "7211"
+  },
+  {
+    "course_name": "Prak. Pemrograman Berorientasi Objek",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7211"
+  },
+  {
+    "course_name": "Bahasa Inggris I",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "7212"
+  },
+  {
+    "course_name": "Interaksi Manusia dan Komputer",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7212"
+  },
+  {
+    "course_name": "Interaksi Manusia dan Komputer",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "7213"
+  },
+  {
+    "course_name": "Kriptografi dan Keamanan Siber",
+    "date": "2026-01-20",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "7213"
+  },
+  {
+    "course_name": "Bahasa Inggris II",
+    "date": "2026-01-21",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5201"
+  },
+  {
+    "course_name": "Prak. Basis Data",
+    "date": "2026-01-21",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5201"
+  },
+  {
+    "course_name": "Pemrograman Web",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5201"
+  },
+  {
+    "course_name": "Kalkulus II",
+    "date": "2026-01-22",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5202"
+  },
+  {
+    "course_name": "Matematika Diskrit",
+    "date": "2026-01-22",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5202"
+  },
+  {
+    "course_name": "Algoritma dan Struktur Data",
+    "date": "2026-01-23",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5203"
+  },
+  {
+    "course_name": "Dasar Pemrograman",
+    "date": "2026-01-23",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5203"
+  },
+  {
+    "course_name": "Inovasi dan Kewirausahaan",
+    "date": "2026-01-24",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5204"
+  },
+  {
+    "course_name": "Pemrograman Perangkat Bergerak",
+    "date": "2026-01-24",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5204"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5204"
+  },
+  {
+    "course_name": "Pengantar Sains Data",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5205"
+  },
+  {
+    "course_name": "Studi Literatur Penulisan Ilmiah",
+    "date": "2026-01-18",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5205"
+  },
+  {
+    "course_name": "Pembangunan Berkelanjutan",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5206"
+  },
+  {
+    "course_name": "Bahasa Inggris I",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5206"
+  },
+  {
+    "course_name": "Pembelajaran Mesin",
+    "date": "2026-01-20",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5207"
+  },
+  {
+    "course_name": "Organisasi dan Arsitektur Komputer",
+    "date": "2026-01-20",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5207"
+  },
+  {
+    "course_name": "Studi Literatur Penulisan Ilmiah",
+    "date": "2026-01-20",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5207"
+  },
+  {
+    "course_name": "Komputasi Paralel dan Terdistribusi",
+    "date": "2026-01-21",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5208"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-21",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5208"
+  },
+  {
+    "course_name": "Pemodelan Bidang Energi",
+    "date": "2026-01-22",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5209"
+  },
+  {
+    "course_name": "Prak. Pemrograman Web",
+    "date": "2026-01-22",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5209"
+  },
+  {
+    "course_name": "Prak. Algoritma dan Struktur Data",
+    "date": "2026-01-23",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5210"
+  },
+  {
+    "course_name": "Bahasa Inggris II",
+    "date": "2026-01-23",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5210"
+  },
+  {
+    "course_name": "Teori Bahasa dan Automata",
+    "date": "2026-01-23",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5210"
+  },
+  {
+    "course_name": "Bahasa Inggris II",
+    "date": "2026-01-24",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5211"
+  },
+  {
+    "course_name": "Pemrograman Berorientasi Objek",
+    "date": "2026-01-24",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5211"
+  },
+  {
+    "course_name": "Probabilitas dan Statistika",
+    "date": "2026-01-18",
+    "start_time": "13:00:00",
+    "end_time": "15:00:00",
+    "room_name": "5212"
+  },
+  {
+    "course_name": "Prak. Sistem Operasi",
+    "date": "2026-01-18",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5212"
+  },
+  {
+    "course_name": "Dasar Pemrograman",
+    "date": "2026-01-19",
+    "start_time": "10:00:00",
+    "end_time": "12:00:00",
+    "room_name": "5213"
+  },
+  {
+    "course_name": "Perancangan dan Analisis Algoritma",
+    "date": "2026-01-19",
+    "start_time": "08:00:00",
+    "end_time": "10:00:00",
+    "room_name": "5213"
+  },
+  {
+    "course_name": "Kalkulus I",
+    "date": "2026-01-19",
+    "start_time": "15:00:00",
+    "end_time": "17:00:00",
+    "room_name": "5213"
+  }
+]
